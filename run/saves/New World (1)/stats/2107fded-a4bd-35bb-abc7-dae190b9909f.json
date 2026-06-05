@@ -1,0 +1,24 @@
+{
+  "stats": {
+    "minecraft:used": {
+      "hackclubmod:void_blossom": 8,
+      "minecraft:crafting_table": 1,
+      "minecraft:netherite_pickaxe": 1,
+      "hackclubmod:starfall_crystal_ore": 15,
+      "hackclubmod:astral_lantern": 6
+    },
+    "minecraft:custom": {
+      "minecraft:interact_with_crafting_table": 2,
+      "minecraft:sprint_one_cm": 2426,
+      "minecraft:time_since_rest": 5180,
+      "minecraft:walk_one_cm": 8151,
+      "minecraft:total_world_time": 7626,
+      "minecraft:leave_game": 1,
+      "minecraft:fly_one_cm": 4820,
+      "minecraft:play_time": 5180,
+      "minecraft:jump": 12,
+      "minecraft:time_since_death": 5180
+    }
+  },
+  "DataVersion": 4671
+}

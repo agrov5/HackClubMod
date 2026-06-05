@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "hackclubmod",
+  "version": "1.0-SNAPSHOT",
+  "name": "Stellar Echoes",
+  "description": "A celestial magic mod — mine Starfall Crystal Ore, craft Star Fragments, and wield the Starweave Wand to reveal hidden creatures with starlight.",
+  "authors": ["HackClub"],
+  "contact": {},
+  "license": "All-Rights-Reserved",
+  "icon": "assets/hackclubmod/icon.png",
+  "environment": "*",
+  "entrypoints": {
+    "fabric-datagen": [
+      "com.hackclub.hackclubmod.client.HackclubmodDataGenerator"
+    ],
+    "client": [
+      "com.hackclub.hackclubmod.client.HackclubmodClient"
+    ],
+    "main": [
+      "com.hackclub.hackclubmod.Hackclubmod"
+    ]
+  },
+  "mixins": [
+    "hackclubmod.mixins.json",
+    {
+      "config": "hackclubmod.client.mixins.json",
+      "environment": "client"
+    }
+  ],
+  "depends": {
+    "fabricloader": ">=0.19.3",
+    "fabric-api": "*",
+    "minecraft": ">=1.21.11"
+  }
+}

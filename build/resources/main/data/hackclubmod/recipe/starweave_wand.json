@@ -1,0 +1,16 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "  S",
+    " S ",
+    "B  "
+  ],
+  "key": {
+    "S": { "item": "hackclubmod:star_fragment" },
+    "B": { "item": "minecraft:blaze_rod" }
+  },
+  "result": {
+    "id": "hackclubmod:starweave_wand",
+    "count": 1
+  }
+}

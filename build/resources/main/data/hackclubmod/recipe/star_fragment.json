@@ -1,0 +1,14 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "DD",
+    "DD"
+  ],
+  "key": {
+    "D": { "item": "hackclubmod:celestial_dust" }
+  },
+  "result": {
+    "id": "hackclubmod:star_fragment",
+    "count": 1
+  }
+}
